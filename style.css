@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(234,230,228);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: rgb(32,19,19);
+}
+nav {
+    padding: 8px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo {
+    width: 12.8%;
+}
+#logo img {
+    width: 100%;
+}
+nav button {
+    background-color: rgb(224,49,49);
+    border: none;
+    border-radius: 25px;
+    padding: 11px 20px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+a {
+    color: rgb(234,230,228);
+    text-decoration: none;
+}
+nav #links {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 42%;
+}
+nav #links a {
+    font-size: 17px;
+    font-weight: 700;
+    color: rgb(234,230,228);
+}
+#allSection {
+    width: 50%;
+    margin: auto;
+    padding: 0;
+    margin-top: 125px;
+}
+section {
+    padding: 0 25px;
+}
+h1 {
+    font-size: 52px;
+    line-height: 55px;
+    font-weight: 500;
+    color: rgb(250,249,249);
+}
+#section1 p {
+    font-size: 28px;
+    width: 90%;
+    margin: 25px 0;
+}
+#section1 a {
+    color: rgb(255,231,163);
+    text-decoration: underline;
+}
+section hr {
+    margin: 45px 27px 30px 27px;
+    border: 1px solid rgb(123,110,104);
+}
+#section2 {
+    margin-top: 35px;
+}
+#section2 button {
+    background: none;
+    border-radius: 25px;
+    border: 1px solid rgb(123,110,104);
+    padding: 10px 16px;
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-right: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+#section2 #all {
+    background-color: rgb(255,199,38);
+    border: none;
+}
+#section2 #all a {
+    color: rgb(32,19,19);
+}
+#section2 #more {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    font-size: 23px;
+}
+#section3 {
+    margin: 45px 0;
+}
+#section3 h2 {
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 40px;
+}
+#section3 p {
+    padding: 7px 0;
+    font-size: 21px;
+}
+#section3 #authors {
+    font-size: 18px;
+}
+#section3 #authors a {
+    color: rgb(255,231,163);
+    font-weight: 700;
+}
+#section3 #tags {
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+#section4 {
+    margin-top: 36px;
+    padding: 20px 38px;
+    background-color: rgb(47,28,28);
+    width: 93%;
+    margin: auto;
+    border-radius: 5px;
+}
+#section4 button {
+    background-color: rgb(224,49,49);
+    border: none;
+    border-radius: 25px;
+    padding: 15px 42px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+#section4 h2 {
+    font-size: 38px;
+    font-weight: 500;
+}
+#section4 form {
+    margin: 20px 0;
+}
+#section4 label {
+    margin-left: 10px;
+    font-size: 20px;
+}
+#section4 input {
+    border-bottom: 1px solid rgb(123,110,104);
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    width: 73%;
+    margin-right: 10px;
+    height: 5vh;
+}
